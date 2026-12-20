@@ -15,3 +15,9 @@ Start for free: Personal OS and attention skills for people; AI Supervision for 
 If this speaks to you, follow and use what I’m building. If it helps, share it, improve it and support humanity’s open CAPEX.
 
 [Сайт](https://wisdom-as-a-service.com/ru) · [GitHub](https://github.com/Helpfulpaw) · [Канал](https://t.me/LowPriorityTasks)
+
+## Start with an MCP
+
+- [forgejo-process-mcp](https://github.com/Helpfulpaw/forgejo-process-mcp) connects an agent to Forgejo's repository and CI/CD workflows. Start with the repository README for its tool contract and setup.
+
+[Browse the public repositories](https://github.com/Helpfulpaw?tab=repositories) · [Explore skills on Wisdom as a Service](https://wisdom-as-a-service.com/ru)
