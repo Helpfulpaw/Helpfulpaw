@@ -16,8 +16,16 @@ If this speaks to you, follow and use what I’m building. If it helps, share it
 
 [Сайт](https://wisdom-as-a-service.com/ru) · [GitHub](https://github.com/Helpfulpaw) · [Канал](https://t.me/LowPriorityTasks)
 
-## Start with an MCP
+## Public projects
 
-- [forgejo-process-mcp](https://github.com/Helpfulpaw/forgejo-process-mcp) connects an agent to Forgejo's repository and CI/CD workflows. Start with the repository README for its tool contract and setup.
+- [Wisdom as a Service](https://wisdom-as-a-service.com/ru) — project website and skill catalog.
+- [forgejo-process-mcp](https://github.com/Helpfulpaw/forgejo-process-mcp) — async Forgejo delivery-process MCP (MIT).
+- [Perfect Plan](https://github.com/Helpfulpaw/perfect_plan) — experimental docs-as-code workflow and reusable review gates (MIT).
+- [LAN Orchestrator MCP Skill](https://github.com/Helpfulpaw/-data_annotation_llm) — research prototype for annotation and evaluation workflows; not the hosted service.
+- [Penpot Exporter](https://github.com/Helpfulpaw/penpot_from_chrome) — early browser-extension prototype; full page export is not implemented.
+
+## Open-source contributions
+
+We aim to return reproducible bug fixes and benchmark-validated improvements to upstream projects, with attribution, comparable evaluation conditions, and clear limitations.
 
 [Browse the public repositories](https://github.com/Helpfulpaw?tab=repositories) · [Explore skills on Wisdom as a Service](https://wisdom-as-a-service.com/ru)
